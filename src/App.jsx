@@ -6,7 +6,8 @@ import ProfessionalSkills from './components/ProfessionalSkills'
 import SelectedProjects from './components/SelectedProjects'
 import Projects from './components/Projects'
 import Footer from './components/Footer'
-import './App.css'
+import './App.css';
+import ScrollButtons from './components/ScrollButtons.jsx'
 
 function App() {
   useEffect(() => {
@@ -23,6 +24,7 @@ function App() {
       <SelectedProjects />
       <Projects />
       <Footer />
+      <ScrollButtons />
     </div>
   )
 }
