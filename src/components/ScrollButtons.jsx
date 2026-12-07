@@ -72,14 +72,14 @@ export default function ScrollButtons() {
     background: "none",
     border: "none",
     cursor: "pointer",
-    color: "#c05cf6",
+    color: "#5B7CFF",
     display: "flex",
     flexDirection: "column",
     alignItems: "center",
   };
   const disabledStyle = { opacity: 0.3, cursor: "not-allowed" };
-  const lineStyle = { width: "24px", height: "1px", background: "#c05cf6", marginBottom: "4px", marginTop: "4px" };
-  const numberStyle = { fontSize: "20px", fontWeight: "bold", color: "#c05cf6" };
+  const lineStyle = { width: "24px", height: "1px", background: "#5B7CFF", marginBottom: "4px", marginTop: "4px" };
+  const numberStyle = { fontSize: "20px", fontWeight: "bold", color: "#5B7CFF" };
   const totalStyle = { fontSize: "14px", color: "#52505b" };
 
   return (
