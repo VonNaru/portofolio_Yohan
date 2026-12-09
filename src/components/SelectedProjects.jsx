@@ -18,6 +18,14 @@ function SelectedProjects() {
       technologies: ['React', 'Node.js', 'MongoDB'],
       link: 'https://github.com/VonNaru/Manajer-pendapatan-pengeluaran',
       status: 'coming-soon'
+    },
+    {
+      title: 'Warung Yohan',
+      description: 'A modern web application for Warung Yohan, showcasing products and services with a clean and responsive interface.',
+      category: 'WEB APP',
+      technologies: ['React', 'CSS', 'Netlify'],
+      link: 'https://warung-yohan.netlify.app/',
+      status: 'completed'
     }
   ]
 
